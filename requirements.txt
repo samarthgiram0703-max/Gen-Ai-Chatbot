@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+openpyxl
+requests
+python-dotenv
+sentence-transformers
+faiss-cpu
+torch
+torchvision
